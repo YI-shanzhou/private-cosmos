@@ -12675,5 +12675,109 @@
         "color"
       ]
     }
+  },
+  {
+    "id": "body_0238",
+    "type": "wormhole",
+    "type_cn": "虫洞",
+    "name": "澜行星·神秘",
+    "epoch": 238,
+    "born_at": "2026-11-28T23:22:32",
+    "collision_text": "「The Long Tails of Come…」在「波粒二象性：光既是波也是粒子，取决于你如何观…」的引力下弯曲，折成神秘的弧线。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "apo_89",
+      "sci_12"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "The Long Tails of Comet NEOWISE",
+        "source": "NASA APOD 2020-07-16"
+      },
+      "b": {
+        "domain": "science",
+        "text": "波粒二象性：光既是波也是粒子，取决于你如何观察它",
+        "source": "量子力学"
+      }
+    },
+    "tags": {
+      "moods": [
+        "神秘",
+        "孤寂",
+        "苍凉",
+        "诡谲"
+      ],
+      "themes": [
+        "行星",
+        "二象"
+      ],
+      "domains": [
+        "astronomy",
+        "science"
+      ],
+      "intensity": 4,
+      "eras": [
+        "现代"
+      ]
+    },
+    "visual": {
+      "color": "#8B5CF6",
+      "size": 0.7,
+      "luminosity": 0.54
+    }
+  },
+  {
+    "id": "body_0239",
+    "type": "void",
+    "type_cn": "虚空",
+    "name": "弦冰雪·孤寂",
+    "epoch": 239,
+    "born_at": "2026-11-28T23:22:37",
+    "collision_text": "当「冰冻星球上暴风雪中独行的人影，白色吞噬了一切…」遇见「费米悖论：宇宙如此广袤古老，外星文明理应存在…」，孤寂的引力把它们拧成了新的轨道。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "cin_29",
+      "sci_08"
+    ],
+    "composition": {
+      "a": {
+        "domain": "cinema",
+        "text": "冰冻星球上暴风雪中独行的人影，白色吞噬了一切边界",
+        "source": "《雪国列车》"
+      },
+      "b": {
+        "domain": "science",
+        "text": "费米悖论：宇宙如此广袤古老，外星文明理应存在，但我们至今未发现任何踪迹",
+        "source": "费米悖论"
+      }
+    },
+    "tags": {
+      "moods": [
+        "孤寂",
+        "苍凉",
+        "诡谲"
+      ],
+      "themes": [
+        "冰雪",
+        "沉默"
+      ],
+      "domains": [
+        "cinema",
+        "science"
+      ],
+      "intensity": 4,
+      "eras": [
+        "当代",
+        "现代"
+      ]
+    },
+    "visual": {
+      "color": "#475569",
+      "size": 0.3,
+      "luminosity": 0.56
+    }
   }
 ]

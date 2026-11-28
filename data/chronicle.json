@@ -1657,5 +1657,19 @@
     "event": "lineage",
     "body_id": "body_0237",
     "summary": "第237纪元：行星「辉编织·宁静」繁衍出第1代子嗣——卫星「辉编织·宁静·子」"
+  },
+  {
+    "epoch": 238,
+    "timestamp": "2026-11-28T23:22:32",
+    "event": "genesis",
+    "body_id": "body_0238",
+    "summary": "第238纪元：astronomy×science碰撞，诞生虫洞「澜行星·神秘」"
+  },
+  {
+    "epoch": 239,
+    "timestamp": "2026-11-28T23:22:37",
+    "event": "genesis",
+    "body_id": "body_0239",
+    "summary": "第239纪元：cinema×science碰撞，诞生虚空「弦冰雪·孤寂」"
   }
 ]

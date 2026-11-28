@@ -12676,6 +12676,110 @@ window.COSMOS_DATA = [
         "color"
       ]
     }
+  },
+  {
+    "id": "body_0238",
+    "type": "wormhole",
+    "type_cn": "虫洞",
+    "name": "澜行星·神秘",
+    "epoch": 238,
+    "born_at": "2026-11-28T23:22:32",
+    "collision_text": "「The Long Tails of Come…」在「波粒二象性：光既是波也是粒子，取决于你如何观…」的引力下弯曲，折成神秘的弧线。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "apo_89",
+      "sci_12"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "The Long Tails of Comet NEOWISE",
+        "source": "NASA APOD 2020-07-16"
+      },
+      "b": {
+        "domain": "science",
+        "text": "波粒二象性：光既是波也是粒子，取决于你如何观察它",
+        "source": "量子力学"
+      }
+    },
+    "tags": {
+      "moods": [
+        "神秘",
+        "孤寂",
+        "苍凉",
+        "诡谲"
+      ],
+      "themes": [
+        "行星",
+        "二象"
+      ],
+      "domains": [
+        "astronomy",
+        "science"
+      ],
+      "intensity": 4,
+      "eras": [
+        "现代"
+      ]
+    },
+    "visual": {
+      "color": "#8B5CF6",
+      "size": 0.7,
+      "luminosity": 0.54
+    }
+  },
+  {
+    "id": "body_0239",
+    "type": "void",
+    "type_cn": "虚空",
+    "name": "弦冰雪·孤寂",
+    "epoch": 239,
+    "born_at": "2026-11-28T23:22:37",
+    "collision_text": "当「冰冻星球上暴风雪中独行的人影，白色吞噬了一切…」遇见「费米悖论：宇宙如此广袤古老，外星文明理应存在…」，孤寂的引力把它们拧成了新的轨道。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "cin_29",
+      "sci_08"
+    ],
+    "composition": {
+      "a": {
+        "domain": "cinema",
+        "text": "冰冻星球上暴风雪中独行的人影，白色吞噬了一切边界",
+        "source": "《雪国列车》"
+      },
+      "b": {
+        "domain": "science",
+        "text": "费米悖论：宇宙如此广袤古老，外星文明理应存在，但我们至今未发现任何踪迹",
+        "source": "费米悖论"
+      }
+    },
+    "tags": {
+      "moods": [
+        "孤寂",
+        "苍凉",
+        "诡谲"
+      ],
+      "themes": [
+        "冰雪",
+        "沉默"
+      ],
+      "domains": [
+        "cinema",
+        "science"
+      ],
+      "intensity": 4,
+      "eras": [
+        "当代",
+        "现代"
+      ]
+    },
+    "visual": {
+      "color": "#475569",
+      "size": 0.3,
+      "luminosity": 0.56
+    }
   }
 ];
 window.CHRONICLE_DATA = [
@@ -14337,6 +14441,20 @@ window.CHRONICLE_DATA = [
     "event": "lineage",
     "body_id": "body_0237",
     "summary": "第237纪元：行星「辉编织·宁静」繁衍出第1代子嗣——卫星「辉编织·宁静·子」"
+  },
+  {
+    "epoch": 238,
+    "timestamp": "2026-11-28T23:22:32",
+    "event": "genesis",
+    "body_id": "body_0238",
+    "summary": "第238纪元：astronomy×science碰撞，诞生虫洞「澜行星·神秘」"
+  },
+  {
+    "epoch": 239,
+    "timestamp": "2026-11-28T23:22:37",
+    "event": "genesis",
+    "body_id": "body_0239",
+    "summary": "第239纪元：cinema×science碰撞，诞生虚空「弦冰雪·孤寂」"
   }
 ];
 window.APOD_DATA = [
@@ -17486,6 +17604,35 @@ window.APOD_DATA = [
       "domain": "astronomy"
     },
     "fetched_at": "2026-10-23T21:00:08.895115"
+  },
+  {
+    "date": "2026-10-05",
+    "title": "NASA Science",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "local_path": "assets/apod/apod_2026-10-05.jpg",
+    "explanation": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent",
+    "tags": {
+      "colors": [
+        "#101010",
+        "#103090",
+        "#f0f0f0"
+      ],
+      "themes": [
+        {
+          "en": "moon",
+          "cn": "月球"
+        },
+        {
+          "en": "orbit",
+          "cn": "轨道"
+        }
+      ],
+      "moods": [
+        "未知"
+      ],
+      "domain": "astronomy"
+    },
+    "fetched_at": "2026-11-28T23:22:27.635171"
   }
 ];
 window.DAILY_REPORTS = [
@@ -18350,8 +18497,8 @@ window.DAILY_REPORTS = [
   },
   {
     "date": "2026-11-28",
-    "summary": "今日宇宙诞生了2颗新天体，其中1颗源自古老天体的血脉延续。星云、卫星在science、astronomy、philosophy、geography的碰撞中绽放，情绪以壮阔、宁静为主导。",
-    "body_count": 2,
+    "summary": "今日宇宙又长大了——2颗新天体在cinema、science、astronomy领域的碰撞中诞生。虫洞、虚空们带着神秘、孤寂的情绪，在星空中找到了自己的位置。",
+    "body_count": 4,
     "new_bodies": [
       {
         "name": "渺意识·壮阔",
@@ -18362,36 +18509,49 @@ window.DAILY_REPORTS = [
         "name": "辉编织·宁静·子",
         "type_cn": "卫星",
         "id": "body_0237"
+      },
+      {
+        "name": "澜行星·神秘",
+        "type_cn": "虫洞",
+        "id": "body_0238"
+      },
+      {
+        "name": "弦冰雪·孤寂",
+        "type_cn": "虚空",
+        "id": "body_0239"
       }
     ],
     "mood_distribution": {
       "壮阔": 1,
-      "宁静": 1
+      "宁静": 1,
+      "神秘": 1,
+      "孤寂": 1
     },
     "domain_distribution": {
-      "science": 1,
-      "astronomy": 1,
+      "science": 3,
+      "astronomy": 2,
       "philosophy": 1,
-      "geography": 1
+      "geography": 1,
+      "cinema": 1
     },
     "lineage_count": 1,
     "triple_count": 0
   }
 ];
 window.COSMOS_STATS = {
-  "total_bodies": 237,
-  "chronicle_entries": 237,
+  "total_bodies": 239,
+  "chronicle_entries": 239,
   "daily_report_count": 30,
   "type_distribution": {
     "流浪行星": 22,
     "白矮星": 22,
     "暗物质": 17,
+    "虫洞": 16,
     "星系": 15,
-    "虫洞": 15,
     "星云": 14,
     "卫星": 13,
+    "虚空": 13,
     "超空洞": 13,
-    "虚空": 12,
     "尘埃云": 11,
     "彗星": 11,
     "遗迹": 11,
@@ -18411,25 +18571,25 @@ window.COSMOS_STATS = {
   },
   "mood_distribution": {
     "壮阔": 113,
-    "苍凉": 105,
-    "诡谲": 91,
-    "孤寂": 77,
+    "苍凉": 107,
+    "诡谲": 93,
+    "孤寂": 79,
     "宁静": 76,
     "未知": 62,
     "激烈": 61,
-    "神秘": 54,
+    "神秘": 55,
     "希望": 43,
     "辽阔": 41,
     "激越": 32,
     "热闹": 7
   },
   "domain_distribution": {
-    "astronomy": 77,
+    "astronomy": 78,
     "philosophy": 75,
     "myth": 67,
     "literature": 65,
-    "science": 48,
-    "cinema": 47,
+    "science": 50,
+    "cinema": 48,
     "history": 41,
     "geography": 37,
     "music": 36,
