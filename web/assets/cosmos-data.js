@@ -12780,6 +12780,116 @@ window.COSMOS_DATA = [
       "size": 0.3,
       "luminosity": 0.56
     }
+  },
+  {
+    "id": "body_0240",
+    "type": "remnant",
+    "type_cn": "遗迹",
+    "name": "魄封存·未知·子",
+    "epoch": 240,
+    "born_at": "2026-11-29T23:42:06",
+    "collision_text": "「NASA Science」倒映在「第五交响曲·命运」里，裂成一片未知的星云。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "apo_41",
+      "mus_15"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "NASA Science",
+        "source": "NASA APOD 2007-03-09"
+      },
+      "b": {
+        "domain": "music",
+        "text": "第五交响曲·命运",
+        "source": "贝多芬"
+      }
+    },
+    "tags": {
+      "moods": [
+        "未知",
+        "激烈",
+        "壮阔"
+      ],
+      "themes": [
+        "命运"
+      ],
+      "domains": [
+        "astronomy",
+        "music"
+      ],
+      "intensity": 5,
+      "eras": [
+        "古典"
+      ]
+    },
+    "visual": {
+      "color": "#667b7c",
+      "size": 0.41,
+      "luminosity": 0.67
+    },
+    "lineage": {
+      "parent_id": "body_0175",
+      "generation": 1,
+      "inherited_traits": [
+        "type_family",
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "body_0241",
+    "type": "star",
+    "type_cn": "恒星",
+    "name": "弦渴望·希望",
+    "epoch": 241,
+    "born_at": "2026-11-29T23:42:11",
+    "collision_text": "「图兰朵·今夜无人入睡」撞上「哥伦布的船队驶向未知的西方，地平线尽头不是深…」，碎成一团希望的星尘。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "mus_20",
+      "his_07"
+    ],
+    "composition": {
+      "a": {
+        "domain": "music",
+        "text": "图兰朵·今夜无人入睡",
+        "source": "普契尼"
+      },
+      "b": {
+        "domain": "history",
+        "text": "哥伦布的船队驶向未知的西方，地平线尽头不是深渊，而是一个新世界",
+        "source": "哥伦布发现新大陆·1492年"
+      }
+    },
+    "tags": {
+      "moods": [
+        "希望",
+        "激越",
+        "壮阔"
+      ],
+      "themes": [
+        "渴望",
+        "远航"
+      ],
+      "domains": [
+        "music",
+        "history"
+      ],
+      "intensity": 4,
+      "eras": [
+        "浪漫",
+        "近代"
+      ]
+    },
+    "visual": {
+      "color": "#FBBF24",
+      "size": 0.64,
+      "luminosity": 0.65
+    }
   }
 ];
 window.CHRONICLE_DATA = [
@@ -14455,6 +14565,20 @@ window.CHRONICLE_DATA = [
     "event": "genesis",
     "body_id": "body_0239",
     "summary": "第239纪元：cinema×science碰撞，诞生虚空「弦冰雪·孤寂」"
+  },
+  {
+    "epoch": 240,
+    "timestamp": "2026-11-29T23:42:06",
+    "event": "lineage",
+    "body_id": "body_0240",
+    "summary": "第240纪元：遗迹「魄封存·苍凉」繁衍出第1代子嗣——遗迹「魄封存·未知·子」"
+  },
+  {
+    "epoch": 241,
+    "timestamp": "2026-11-29T23:42:11",
+    "event": "genesis",
+    "body_id": "body_0241",
+    "summary": "第241纪元：music×history碰撞，诞生恒星「弦渴望·希望」"
   }
 ];
 window.APOD_DATA = [
@@ -17557,6 +17681,26 @@ window.APOD_DATA = [
     "fetched_at": "2026-08-21T18:33:46.617771"
   },
   {
+    "date": "2025-12-19",
+    "title": "NASA Science",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "local_path": "assets/apod/apod_2025-12-19.jpg",
+    "explanation": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\t\t\t",
+    "tags": {
+      "colors": [
+        "#101010",
+        "#103090",
+        "#f0f0f0"
+      ],
+      "themes": [],
+      "moods": [
+        "未知"
+      ],
+      "domain": "astronomy"
+    },
+    "fetched_at": "2026-11-29T23:42:00.564785"
+  },
+  {
     "date": "2026-01-17",
     "title": "Apollo 14: A View from Antares",
     "url": "https://apod.nasa.gov/apod/image/2601/a14pan9335-43emj.jpg",
@@ -17636,35 +17780,6 @@ window.APOD_DATA = [
   }
 ];
 window.DAILY_REPORTS = [
-  {
-    "date": "2026-10-19",
-    "summary": "今日宇宙又长大了——2颗新天体在history、myth、music、cinema领域的碰撞中诞生。超空洞、遗迹们带着辽阔、苍凉的情绪，在星空中找到了自己的位置。",
-    "body_count": 2,
-    "new_bodies": [
-      {
-        "name": "焰献祭·辽阔",
-        "type_cn": "超空洞",
-        "id": "body_0174"
-      },
-      {
-        "name": "魄封存·苍凉",
-        "type_cn": "遗迹",
-        "id": "body_0175"
-      }
-    ],
-    "mood_distribution": {
-      "苍凉": 1,
-      "辽阔": 1
-    },
-    "domain_distribution": {
-      "history": 1,
-      "myth": 1,
-      "music": 1,
-      "cinema": 1
-    },
-    "lineage_count": 0,
-    "triple_count": 0
-  },
   {
     "date": "2026-10-20",
     "summary": "今日宇宙又长大了——2颗新天体在myth、cinema、literature领域的碰撞中诞生。尘埃云、黑洞们带着宁静、诡谲的情绪，在星空中找到了自己的位置。",
@@ -18536,11 +18651,39 @@ window.DAILY_REPORTS = [
     },
     "lineage_count": 1,
     "triple_count": 0
+  },
+  {
+    "date": "2026-11-29",
+    "summary": "今日宇宙诞生了2颗新天体，其中1颗源自古老天体的血脉延续。遗迹、恒星在astronomy、music、history的碰撞中绽放，情绪以未知、希望为主导。",
+    "body_count": 2,
+    "new_bodies": [
+      {
+        "name": "魄封存·未知·子",
+        "type_cn": "遗迹",
+        "id": "body_0240"
+      },
+      {
+        "name": "弦渴望·希望",
+        "type_cn": "恒星",
+        "id": "body_0241"
+      }
+    ],
+    "mood_distribution": {
+      "未知": 1,
+      "希望": 1
+    },
+    "domain_distribution": {
+      "astronomy": 1,
+      "music": 2,
+      "history": 1
+    },
+    "lineage_count": 1,
+    "triple_count": 0
   }
 ];
 window.COSMOS_STATS = {
-  "total_bodies": 239,
-  "chronicle_entries": 239,
+  "total_bodies": 241,
+  "chronicle_entries": 241,
   "daily_report_count": 30,
   "type_distribution": {
     "流浪行星": 22,
@@ -18552,12 +18695,12 @@ window.COSMOS_STATS = {
     "卫星": 13,
     "虚空": 13,
     "超空洞": 13,
+    "遗迹": 12,
     "尘埃云": 11,
     "彗星": 11,
-    "遗迹": 11,
     "黑洞": 11,
+    "恒星": 7,
     "超新星": 7,
-    "恒星": 6,
     "行星": 6,
     "类星体": 5,
     "脉冲星": 5,
@@ -18570,36 +18713,36 @@ window.COSMOS_STATS = {
     "千新星": 1
   },
   "mood_distribution": {
-    "壮阔": 113,
+    "壮阔": 115,
     "苍凉": 107,
     "诡谲": 93,
     "孤寂": 79,
     "宁静": 76,
-    "未知": 62,
-    "激烈": 61,
+    "未知": 63,
+    "激烈": 62,
     "神秘": 55,
-    "希望": 43,
+    "希望": 44,
     "辽阔": 41,
-    "激越": 32,
+    "激越": 33,
     "热闹": 7
   },
   "domain_distribution": {
-    "astronomy": 78,
+    "astronomy": 79,
     "philosophy": 75,
     "myth": 67,
     "literature": 65,
     "science": 50,
     "cinema": 48,
-    "history": 41,
+    "history": 42,
+    "music": 38,
     "geography": 37,
-    "music": 36,
     "art": 29
   },
   "generation": {
     "max_generation": 2,
-    "lineage_bodies": 38,
+    "lineage_bodies": 39,
     "distribution": {
-      "第1代": 35,
+      "第1代": 36,
       "第2代": 3
     }
   }

@@ -1,34 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "summary": "今日宇宙又长大了——2颗新天体在history、myth、music、cinema领域的碰撞中诞生。超空洞、遗迹们带着辽阔、苍凉的情绪，在星空中找到了自己的位置。",
-    "body_count": 2,
-    "new_bodies": [
-      {
-        "name": "焰献祭·辽阔",
-        "type_cn": "超空洞",
-        "id": "body_0174"
-      },
-      {
-        "name": "魄封存·苍凉",
-        "type_cn": "遗迹",
-        "id": "body_0175"
-      }
-    ],
-    "mood_distribution": {
-      "苍凉": 1,
-      "辽阔": 1
-    },
-    "domain_distribution": {
-      "history": 1,
-      "myth": 1,
-      "music": 1,
-      "cinema": 1
-    },
-    "lineage_count": 0,
-    "triple_count": 0
-  },
-  {
     "date": "2026-10-20",
     "summary": "今日宇宙又长大了——2颗新天体在myth、cinema、literature领域的碰撞中诞生。尘埃云、黑洞们带着宁静、诡谲的情绪，在星空中找到了自己的位置。",
     "body_count": 2,
@@ -896,6 +867,34 @@
       "philosophy": 1,
       "geography": 1,
       "cinema": 1
+    },
+    "lineage_count": 1,
+    "triple_count": 0
+  },
+  {
+    "date": "2026-11-29",
+    "summary": "今日宇宙诞生了2颗新天体，其中1颗源自古老天体的血脉延续。遗迹、恒星在astronomy、music、history的碰撞中绽放，情绪以未知、希望为主导。",
+    "body_count": 2,
+    "new_bodies": [
+      {
+        "name": "魄封存·未知·子",
+        "type_cn": "遗迹",
+        "id": "body_0240"
+      },
+      {
+        "name": "弦渴望·希望",
+        "type_cn": "恒星",
+        "id": "body_0241"
+      }
+    ],
+    "mood_distribution": {
+      "未知": 1,
+      "希望": 1
+    },
+    "domain_distribution": {
+      "astronomy": 1,
+      "music": 2,
+      "history": 1
     },
     "lineage_count": 1,
     "triple_count": 0

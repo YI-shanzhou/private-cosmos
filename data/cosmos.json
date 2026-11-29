@@ -12779,5 +12779,115 @@
       "size": 0.3,
       "luminosity": 0.56
     }
+  },
+  {
+    "id": "body_0240",
+    "type": "remnant",
+    "type_cn": "遗迹",
+    "name": "魄封存·未知·子",
+    "epoch": 240,
+    "born_at": "2026-11-29T23:42:06",
+    "collision_text": "「NASA Science」倒映在「第五交响曲·命运」里，裂成一片未知的星云。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "apo_41",
+      "mus_15"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "NASA Science",
+        "source": "NASA APOD 2007-03-09"
+      },
+      "b": {
+        "domain": "music",
+        "text": "第五交响曲·命运",
+        "source": "贝多芬"
+      }
+    },
+    "tags": {
+      "moods": [
+        "未知",
+        "激烈",
+        "壮阔"
+      ],
+      "themes": [
+        "命运"
+      ],
+      "domains": [
+        "astronomy",
+        "music"
+      ],
+      "intensity": 5,
+      "eras": [
+        "古典"
+      ]
+    },
+    "visual": {
+      "color": "#667b7c",
+      "size": 0.41,
+      "luminosity": 0.67
+    },
+    "lineage": {
+      "parent_id": "body_0175",
+      "generation": 1,
+      "inherited_traits": [
+        "type_family",
+        "color"
+      ]
+    }
+  },
+  {
+    "id": "body_0241",
+    "type": "star",
+    "type_cn": "恒星",
+    "name": "弦渴望·希望",
+    "epoch": 241,
+    "born_at": "2026-11-29T23:42:11",
+    "collision_text": "「图兰朵·今夜无人入睡」撞上「哥伦布的船队驶向未知的西方，地平线尽头不是深…」，碎成一团希望的星尘。",
+    "collision_mode": "local",
+    "collision_type": "dual",
+    "parents": [
+      "mus_20",
+      "his_07"
+    ],
+    "composition": {
+      "a": {
+        "domain": "music",
+        "text": "图兰朵·今夜无人入睡",
+        "source": "普契尼"
+      },
+      "b": {
+        "domain": "history",
+        "text": "哥伦布的船队驶向未知的西方，地平线尽头不是深渊，而是一个新世界",
+        "source": "哥伦布发现新大陆·1492年"
+      }
+    },
+    "tags": {
+      "moods": [
+        "希望",
+        "激越",
+        "壮阔"
+      ],
+      "themes": [
+        "渴望",
+        "远航"
+      ],
+      "domains": [
+        "music",
+        "history"
+      ],
+      "intensity": 4,
+      "eras": [
+        "浪漫",
+        "近代"
+      ]
+    },
+    "visual": {
+      "color": "#FBBF24",
+      "size": 0.64,
+      "luminosity": 0.65
+    }
   }
 ]
