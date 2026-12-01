@@ -12890,6 +12890,128 @@ window.COSMOS_DATA = [
       "size": 0.64,
       "luminosity": 0.65
     }
+  },
+  {
+    "id": "body_0242",
+    "type": "remnant",
+    "type_cn": "遗迹",
+    "name": "茫流逝·苍凉",
+    "epoch": 242,
+    "born_at": "2026-12-01T08:20:06",
+    "collision_text": "「无可奈何花落去，似曾相识燕归来」穿过「大过滤器：从无机物到星际文明之间必有一道几乎…」和「末世废土上，一辆卡车载着最后的种子驶向远方的…」，在混沌中凝成苍凉的星环。",
+    "collision_mode": "local",
+    "collision_type": "triple",
+    "parents": [
+      "lit_24",
+      "sci_26",
+      "cin_22"
+    ],
+    "composition": {
+      "a": {
+        "domain": "literature",
+        "text": "无可奈何花落去，似曾相识燕归来",
+        "source": "晏殊《浣溪沙》"
+      },
+      "b": {
+        "domain": "science",
+        "text": "大过滤器：从无机物到星际文明之间必有一道几乎不可逾越的鸿沟，人类是否已跨越尚不可知",
+        "source": "大过滤器理论"
+      },
+      "c": {
+        "domain": "cinema",
+        "text": "末世废土上，一辆卡车载着最后的种子驶向远方的山",
+        "source": "《疯狂的麦克斯4》"
+      }
+    },
+    "tags": {
+      "moods": [
+        "苍凉",
+        "宁静",
+        "未知",
+        "希望"
+      ],
+      "themes": [
+        "流逝",
+        "过滤器",
+        "种子"
+      ],
+      "domains": [
+        "literature",
+        "science",
+        "cinema"
+      ],
+      "intensity": 3,
+      "eras": [
+        "宋",
+        "现代",
+        "当代"
+      ]
+    },
+    "visual": {
+      "color": "#64748B",
+      "size": 0.53,
+      "luminosity": 0.37
+    }
+  },
+  {
+    "id": "body_0243",
+    "type": "rogue_planet",
+    "type_cn": "流浪行星",
+    "name": "弦丝路·未知",
+    "epoch": 243,
+    "born_at": "2026-12-01T08:20:14",
+    "collision_text": "「NASA Science」「丝绸之路驼铃万里，茶叶、丝绸与香料穿越沙漠，…」「不知周之梦为胡蝶与，胡蝶之梦为周与」相互缠绕，编织出一片未知的星云。",
+    "collision_mode": "local",
+    "collision_type": "triple",
+    "parents": [
+      "apo_110",
+      "his_05",
+      "phi_18"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "NASA Science",
+        "source": "NASA APOD 2026-07-14"
+      },
+      "b": {
+        "domain": "history",
+        "text": "丝绸之路驼铃万里，茶叶、丝绸与香料穿越沙漠，东西方在商队篝火旁第一次握手",
+        "source": "丝绸之路·公元前2世纪"
+      },
+      "c": {
+        "domain": "philosophy",
+        "text": "不知周之梦为胡蝶与，胡蝶之梦为周与",
+        "source": "庄子《齐物论》"
+      }
+    },
+    "tags": {
+      "moods": [
+        "未知",
+        "辽阔",
+        "宁静",
+        "诡谲"
+      ],
+      "themes": [
+        "丝路",
+        "梦境"
+      ],
+      "domains": [
+        "astronomy",
+        "history",
+        "philosophy"
+      ],
+      "intensity": 4,
+      "eras": [
+        "古代",
+        "先秦"
+      ]
+    },
+    "visual": {
+      "color": "#8A86A8",
+      "size": 0.79,
+      "luminosity": 0.29
+    }
   }
 ];
 window.CHRONICLE_DATA = [
@@ -14579,6 +14701,20 @@ window.CHRONICLE_DATA = [
     "event": "genesis",
     "body_id": "body_0241",
     "summary": "第241纪元：music×history碰撞，诞生恒星「弦渴望·希望」"
+  },
+  {
+    "epoch": 242,
+    "timestamp": "2026-12-01T08:20:06",
+    "event": "genesis",
+    "body_id": "body_0242",
+    "summary": "第242纪元：literature×science碰撞，诞生遗迹「茫流逝·苍凉」"
+  },
+  {
+    "epoch": 243,
+    "timestamp": "2026-12-01T08:20:14",
+    "event": "genesis",
+    "body_id": "body_0243",
+    "summary": "第243纪元：astronomy×history碰撞，诞生流浪行星「弦丝路·未知」"
   }
 ];
 window.APOD_DATA = [
@@ -16324,6 +16460,26 @@ window.APOD_DATA = [
     "fetched_at": "2026-08-22T18:27:08.386004"
   },
   {
+    "date": "2013-05-16",
+    "title": "NASA Science",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "local_path": "assets/apod/apod_2013-05-16.jpg",
+    "explanation": "Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.\t\t\t",
+    "tags": {
+      "colors": [
+        "#101010",
+        "#103090",
+        "#f0f0f0"
+      ],
+      "themes": [],
+      "moods": [
+        "未知"
+      ],
+      "domain": "astronomy"
+    },
+    "fetched_at": "2026-12-01T08:20:00.027603"
+  },
+  {
     "date": "2014-02-24",
     "title": "NASA Science",
     "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
@@ -17781,34 +17937,6 @@ window.APOD_DATA = [
 ];
 window.DAILY_REPORTS = [
   {
-    "date": "2026-10-20",
-    "summary": "今日宇宙又长大了——2颗新天体在myth、cinema、literature领域的碰撞中诞生。尘埃云、黑洞们带着宁静、诡谲的情绪，在星空中找到了自己的位置。",
-    "body_count": 2,
-    "new_bodies": [
-      {
-        "name": "茫净土·宁静",
-        "type_cn": "尘埃云",
-        "id": "body_0176"
-      },
-      {
-        "name": "焰吞噬·诡谲",
-        "type_cn": "黑洞",
-        "id": "body_0177"
-      }
-    ],
-    "mood_distribution": {
-      "宁静": 1,
-      "诡谲": 1
-    },
-    "domain_distribution": {
-      "myth": 1,
-      "cinema": 1,
-      "literature": 2
-    },
-    "lineage_count": 0,
-    "triple_count": 0
-  },
-  {
     "date": "2026-10-22",
     "summary": "今日宇宙诞生了2颗新天体，其中1颗源自古老天体的血脉延续。星云、遗迹在astronomy、philosophy、literature、cinema的碰撞中绽放，情绪以壮阔、孤寂为主导。",
     "body_count": 2,
@@ -18679,14 +18807,45 @@ window.DAILY_REPORTS = [
     },
     "lineage_count": 1,
     "triple_count": 0
+  },
+  {
+    "date": "2026-12-01",
+    "summary": "今日宇宙经历了2次三体混沌碰撞，2颗新天体在science、history、cinema、literature、philosophy、astronomy的交叉中诞生。遗迹、流浪行星携带着苍凉、未知的情绪，加入了星空。",
+    "body_count": 2,
+    "new_bodies": [
+      {
+        "name": "茫流逝·苍凉",
+        "type_cn": "遗迹",
+        "id": "body_0242"
+      },
+      {
+        "name": "弦丝路·未知",
+        "type_cn": "流浪行星",
+        "id": "body_0243"
+      }
+    ],
+    "mood_distribution": {
+      "未知": 1,
+      "苍凉": 1
+    },
+    "domain_distribution": {
+      "science": 1,
+      "history": 1,
+      "cinema": 1,
+      "literature": 1,
+      "philosophy": 1,
+      "astronomy": 1
+    },
+    "lineage_count": 0,
+    "triple_count": 2
   }
 ];
 window.COSMOS_STATS = {
-  "total_bodies": 241,
-  "chronicle_entries": 241,
+  "total_bodies": 243,
+  "chronicle_entries": 243,
   "daily_report_count": 30,
   "type_distribution": {
-    "流浪行星": 22,
+    "流浪行星": 23,
     "白矮星": 22,
     "暗物质": 17,
     "虫洞": 16,
@@ -18695,7 +18854,7 @@ window.COSMOS_STATS = {
     "卫星": 13,
     "虚空": 13,
     "超空洞": 13,
-    "遗迹": 12,
+    "遗迹": 13,
     "尘埃云": 11,
     "彗星": 11,
     "黑洞": 11,
@@ -18714,26 +18873,26 @@ window.COSMOS_STATS = {
   },
   "mood_distribution": {
     "壮阔": 115,
-    "苍凉": 107,
-    "诡谲": 93,
+    "苍凉": 108,
+    "诡谲": 94,
     "孤寂": 79,
-    "宁静": 76,
-    "未知": 63,
+    "宁静": 78,
+    "未知": 65,
     "激烈": 62,
     "神秘": 55,
-    "希望": 44,
-    "辽阔": 41,
+    "希望": 45,
+    "辽阔": 42,
     "激越": 33,
     "热闹": 7
   },
   "domain_distribution": {
-    "astronomy": 79,
-    "philosophy": 75,
+    "astronomy": 80,
+    "philosophy": 76,
     "myth": 67,
-    "literature": 65,
-    "science": 50,
-    "cinema": 48,
-    "history": 42,
+    "literature": 66,
+    "science": 51,
+    "cinema": 49,
+    "history": 43,
     "music": 38,
     "geography": 37,
     "art": 29

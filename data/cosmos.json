@@ -12889,5 +12889,127 @@
       "size": 0.64,
       "luminosity": 0.65
     }
+  },
+  {
+    "id": "body_0242",
+    "type": "remnant",
+    "type_cn": "遗迹",
+    "name": "茫流逝·苍凉",
+    "epoch": 242,
+    "born_at": "2026-12-01T08:20:06",
+    "collision_text": "「无可奈何花落去，似曾相识燕归来」穿过「大过滤器：从无机物到星际文明之间必有一道几乎…」和「末世废土上，一辆卡车载着最后的种子驶向远方的…」，在混沌中凝成苍凉的星环。",
+    "collision_mode": "local",
+    "collision_type": "triple",
+    "parents": [
+      "lit_24",
+      "sci_26",
+      "cin_22"
+    ],
+    "composition": {
+      "a": {
+        "domain": "literature",
+        "text": "无可奈何花落去，似曾相识燕归来",
+        "source": "晏殊《浣溪沙》"
+      },
+      "b": {
+        "domain": "science",
+        "text": "大过滤器：从无机物到星际文明之间必有一道几乎不可逾越的鸿沟，人类是否已跨越尚不可知",
+        "source": "大过滤器理论"
+      },
+      "c": {
+        "domain": "cinema",
+        "text": "末世废土上，一辆卡车载着最后的种子驶向远方的山",
+        "source": "《疯狂的麦克斯4》"
+      }
+    },
+    "tags": {
+      "moods": [
+        "苍凉",
+        "宁静",
+        "未知",
+        "希望"
+      ],
+      "themes": [
+        "流逝",
+        "过滤器",
+        "种子"
+      ],
+      "domains": [
+        "literature",
+        "science",
+        "cinema"
+      ],
+      "intensity": 3,
+      "eras": [
+        "宋",
+        "现代",
+        "当代"
+      ]
+    },
+    "visual": {
+      "color": "#64748B",
+      "size": 0.53,
+      "luminosity": 0.37
+    }
+  },
+  {
+    "id": "body_0243",
+    "type": "rogue_planet",
+    "type_cn": "流浪行星",
+    "name": "弦丝路·未知",
+    "epoch": 243,
+    "born_at": "2026-12-01T08:20:14",
+    "collision_text": "「NASA Science」「丝绸之路驼铃万里，茶叶、丝绸与香料穿越沙漠，…」「不知周之梦为胡蝶与，胡蝶之梦为周与」相互缠绕，编织出一片未知的星云。",
+    "collision_mode": "local",
+    "collision_type": "triple",
+    "parents": [
+      "apo_110",
+      "his_05",
+      "phi_18"
+    ],
+    "composition": {
+      "a": {
+        "domain": "astronomy",
+        "text": "NASA Science",
+        "source": "NASA APOD 2026-07-14"
+      },
+      "b": {
+        "domain": "history",
+        "text": "丝绸之路驼铃万里，茶叶、丝绸与香料穿越沙漠，东西方在商队篝火旁第一次握手",
+        "source": "丝绸之路·公元前2世纪"
+      },
+      "c": {
+        "domain": "philosophy",
+        "text": "不知周之梦为胡蝶与，胡蝶之梦为周与",
+        "source": "庄子《齐物论》"
+      }
+    },
+    "tags": {
+      "moods": [
+        "未知",
+        "辽阔",
+        "宁静",
+        "诡谲"
+      ],
+      "themes": [
+        "丝路",
+        "梦境"
+      ],
+      "domains": [
+        "astronomy",
+        "history",
+        "philosophy"
+      ],
+      "intensity": 4,
+      "eras": [
+        "古代",
+        "先秦"
+      ]
+    },
+    "visual": {
+      "color": "#8A86A8",
+      "size": 0.79,
+      "luminosity": 0.29
+    }
   }
 ]

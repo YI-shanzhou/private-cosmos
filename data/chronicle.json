@@ -1685,5 +1685,19 @@
     "event": "genesis",
     "body_id": "body_0241",
     "summary": "第241纪元：music×history碰撞，诞生恒星「弦渴望·希望」"
+  },
+  {
+    "epoch": 242,
+    "timestamp": "2026-12-01T08:20:06",
+    "event": "genesis",
+    "body_id": "body_0242",
+    "summary": "第242纪元：literature×science碰撞，诞生遗迹「茫流逝·苍凉」"
+  },
+  {
+    "epoch": 243,
+    "timestamp": "2026-12-01T08:20:14",
+    "event": "genesis",
+    "body_id": "body_0243",
+    "summary": "第243纪元：astronomy×history碰撞，诞生流浪行星「弦丝路·未知」"
   }
 ]
